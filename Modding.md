@@ -254,6 +254,10 @@ You may be wondering how to export your mod, its quite simple! If you are using 
 <li>Go to Files > Project Structure > artifacts.
 <li>Click the + and then click "JAR" and then "From modules with dependencies"
 <li>Change nothing, just make sure that the resulting .jar name is the same as your main class (examplemod in this case).
+<li>Click "OK".
+<li>Now go to Build > build artifacts and build your .jar file.
+<li>Test your mod by putting it in the games' mod folder (refinery/game/mods)
+<li>Mods can be disabled by putting "[Disabled]" before the mod name, For example, "[Disabled]examplemod.jar".
 </ol>
 
 You can distribute you mod via your own discord, or create a github issue to gain a first impression.
